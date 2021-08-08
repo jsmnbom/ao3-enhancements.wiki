@@ -1,5 +1,7 @@
 How does the Sync feature work?
 
+How can I use it on my phone?
+
 How can I keep using my own bookmarks?
 
 Why is a collection needed?
