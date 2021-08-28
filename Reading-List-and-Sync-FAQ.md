@@ -10,6 +10,13 @@ Please see [Usage on Android](https://github.com/jsmnbom/ao3-enhancements/wiki/U
 
 If you are using a different Pseud for Sync than the one you normally bookmark from, Sync will be perfectly able to create bookmarks of works that you have already bookmarked. The other way around (Sync having created a bookmark, and now you want to create one too for the same work) is a little more difficult - when going to the work page you will see that you only have "Edit bookmark" and no "Create bookmark". Unfortunately this is only something that the AO3 development team can fix, and while it does seem like [they are aware of the issue](https://github.com/otwcode/otwarchive/commit/69947776a7fbed1b6a504b7b7d6aa09ca25ad7ca), it does not seem to have any priority. In the meantime you can append `/bookmarks/new` to the work page URL to create another bookmark for the same work. (full URL would then be `https://archiveofourown.org/works/WORKID/bookmarks/new`)
 
+( NOTE: TODO: This is not the case danmit)
+
+### What does the "Do not delete manually" tag on my bookmarks mean?
+This tag is added because AO3 Enhancements expects the bookmark to exist, and if you delete it via the AO3 website, then AO3 Enhancements will no longer be able to fetch updates for that work, but it will still think that it is able to.
+If you want to delete a bookmark, first delete it from your reading list, and then do a sync. It should automatically be removed. Alternatively if you just want to prevent other users from seeing the bookmark, then you can instead edit the bookmark and set it to private.
+
+
 ### Why not store the data in the bookmark instead of in the collection?
 This would require updating the bookmark every time a thing changes (such as a chapter read, rating changed etc.). This would put a lot of strain on AO3's servers, by using a collection, these changed are all updated in one go. Additionally Sync would then need to check through these bookmarks every time a sync is run - since when updating a bookmark the bookmark date is unaltered - putting even more strain on AO3's servers.
 
